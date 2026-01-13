@@ -9,13 +9,7 @@ body {
     color: #0f172a;
 }
 
-/* NAVBAR LOGO IMAGE */
-.nav-logo {
-    width: 160px;
-    height: auto;
-    object-fit: contain;
-    cursor: pointer;
-}
+
 
 
 /* SCROLL TO TOP BUTTON */
