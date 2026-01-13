@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Zenviro Tech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+    <meta name="description"
+        content="Zenviro Tech provides professional websites, mobile apps, UI/UX design and data solutions for businesses, schools and organizations.">
+    <meta name="keywords"
+        content="Web Development, App Development, UI/UX Design, Power BI, Excel Automation, Digital Services, IT Solutions">
+    <meta name="author" content="Zenviro Tech">
+    <link rel="canonical" href="https://yourdomain.com/">
+    <meta property="og:title" content="Zenviro Tech – Digital Solutions Company" />
+    <meta property="og:description" content="Professional websites, apps & data systems for businesses and schools." />
+    <meta property="og:image" content="https://yourdomain.com/your-image.png" />
+    <meta property="og:url" content="https://yourdomain.com/" />
+    <meta property="og:type" content="website" />
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/logo.png" alt="Zenviro Tech" class="nav-logo">
+        </div>
+
+        <!-- <div class="dark-toggle" onclick="toggleDarkMode()">🌓</div> -->
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        <ul id="menu">
+            <li><a href="#/home">Home</a></li>
+            <li><a href="#/about">About</a></li>
+            <li><a href="#/services">Services</a></li>
+            <li><a href="#/contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- PAGE LOAD AREA -->
+    <div id="app"></div>
+    <div id="footer-area"></div>
+
+
+    <script src="js/router.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({ duration: 700 });
+    </script>
+
+    <!-- Scroll to Top -->
+    <div id="scrollTopBtn" onclick="scrollToTop()">
+        ↑
+    </div>
+
+
+</body>
+
+</html>
